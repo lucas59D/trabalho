@@ -1,70 +1,97 @@
-```html
 <!DOCTYPE html>
-<html lang="pt-BR">
-
+<html lang="pt-br">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Categoria de produtos - Acessórios</title>
+    <title>Loja de TVs e Acessórios</title>
+    <link rel="stylesheet" href="styles.css">
 </head>
 
 <body>
 
-    <h1>Categoria de produtos</h1>
+    <header>
+        <h1>Loja de TVs e Acessórios</h1>
+        <p>Encontre TVs e produtos para sua casa</p>
+    </header>
 
-    <h2>Acessórios</h2>
+    <nav>
+        <a href="#inicio">Home</a>
+        <a href="#tvs">TVs</a>
+        <a href="#acessorios">Acessórios</a>
+        <a href="#contato">Contato</a>
+    </nav>
 
-    <ul>
+    <main id="inicio">
+        <h2>Bem-vindo à nossa loja!</h2>
+        <p>Aqui você encontra alguns modelos de TVs e acessórios.</p>
+        <p>Veja os produtos disponíveis abaixo.</p>
 
-        <li>
-            <img
-                src="https://images.unsplash.com/photo-1608043152269-423dbba4e7e1"
-                alt="Soundbar para televisão"
-                width="300"
-            >
+        <h2 id="tvs">Nossas TVs</h2>
 
-            <h3>Soundbar Samsung</h3>
+        <div class="produto">
+            <img src="https://i5.walmartimages.com/seo/Samsung-55-Class-Crystal-UHD-U7900F-4K-Smart-TV-2025-UN55U7900FFXZA_7e51eab2-91df-4a0c-9014-9b5298cfb839.088834c72013eb53ce50d2a51727740f.jpeg" alt="TV Samsung">
+            <h3>Samsung</h3>
+            <p>TV Samsung Smart</p>
+            <p>Preço: R$ 2.000,00</p>
+            <p>10 vezes de R$ 200,00</p>
+            <a href="https://www.magazineluiza.com.br/smart-tv-43-samsung-4k-uhd-crystal-uhd-un43u8600fgxzd-tizen-bixby-3-hdmi/p/240147300/et/tvcr/" target="_blank">Ver produto</a>
+        </div>
 
-            <h4>Valor à vista: R$ 899,00</h4>
+        <div class="produto">
+            <img src="https://www.lg.com/content/dam/channel/wcms/br/images/produtos/tv/55ut8050psa/2-1600-55ut8050psa-v2.jpg/_jcr_content/renditions/thum-1600x1062.jpeg" alt="TV LG">
+            <h3>LG</h3>
+            <p>TV LG Smart</p>
+            <p>Preço: R$ 5.000,00</p>
+            <p>10 vezes de R$ 500,00</p>
+            <a href="https://www.amazon.com.br/Smart-TV-LG-Processor-25-50UA7500PSA/dp/B0F8KGXJ44/" target="_blank">Ver produto</a>
+        </div>
 
-            <h5>Valor parcelado: R$ 89,90 em 10 vezes</h5>
+        <h2 id="acessorios">Acessórios</h2>
 
-            <a
-                href="https://www.samsung.com/br/audio-devices/soundbar/"
-                target="_blank"
-                rel="noopener noreferrer"
-            >
-                Detalhes
-            </a>
-        </li>
+        <div class="produto">
+            <img src="https://http2.mlstatic.com/D_NQ_NP_2X_888589-MLB102312147541_122025-F-suporte-de-tvs-movel-articulado-para-parede-15--a-58--elg.webp" alt="Suporte ELG">
+            <h3>ELG</h3>
+            <p>Suporte articulado para TV</p>
+            <p>Preço: R$ 120,00</p>
+            <p>2 vezes de R$ 60,00</p>
+            <a href="https://www.mercadolivre.com.br/suporte-de-tvs-movel-articulado-para-parede-15--a-58--elg/up/MLBU3698433426" target="_blank">Ver produto</a>
+        </div>
 
-        <br>
+        <div class="produto">
+            <img src="https://http2.mlstatic.com/D_NQ_NP_2X_857055-MLB89235006860_082025-F-suporte-para-tv-10--a-60--articulado--bra40.webp" alt="Suporte Brasforma">
+            <h3>Brasforma</h3>
+            <p>Suporte articulado BRA40</p>
+            <p>Preço: R$ 160,00</p>
+            <p>2 vezes de R$ 80,00</p>
+            <a href="https://www.mercadolivre.com.br/suporte-para-tv-10--a-60--articulado--bra40/up/MLBU2319276336" target="_blank">Ver produto</a>
+        </div>
 
-        <li>
-            <img
-                src="https://images.unsplash.com/photo-1606813907291-d86efa9b94db"
-                alt="Controle remoto para televisão"
-                width="300"
-            >
+        <h2 id="contato">Entre em contato</h2>
 
-            <h3>Controle Remoto Universal</h3>
+        <form>
+            <label for="nome">Nome:</label><br>
+            <input type="text" id="nome" name="nome" placeholder="Digite seu nome"><br>
 
-            <h4>Valor à vista: R$ 129,00</h4>
+            <label for="email">E-mail:</label><br>
+            <input type="email" id="email" name="email" placeholder="Digite seu e-mail"><br>
 
-            <h5>Valor parcelado: R$ 12,90 em 10 vezes</h5>
+            <label for="produto">Produto desejado:</label><br>
+            <select id="produto" name="produto">
+                <option>Samsung</option>
+                <option>LG</option>
+                <option>Suporte ELG</option>
+                <option>Suporte Brasforma</option>
+            </select><br>
 
-            <a
-                href="https://www.lg.com/br"
-                target="_blank"
-                rel="noopener noreferrer"
-            >
-                Detalhes
-            </a>
-        </li>
+            <input type="submit" value="Enviar">
+            <input type="reset" value="Limpar">
+        </form>
+    </main>
 
-    </ul>
+    <footer>
+        <p>Loja de TVs e Acessórios - 2026</p>
+        <p>Todos os direitos reservados.</p>
+    </footer>
 
 </body>
-
 </html>
-```
