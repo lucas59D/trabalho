@@ -1,0 +1,62 @@
+body {
+            background-color: #eeeeee;
+            font-family: Arial, sans-serif;
+            margin: 20px;
+        }
+
+        header {
+            background-color: #333333;
+            color: white;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav {
+            background-color: #cccccc;
+            padding: 10px;
+            text-align: center;
+        }
+
+        nav a {
+            margin: 10px;
+            color: black;
+        }
+
+        h1 {
+            color: darkblue;
+        }
+
+        .produto {
+            background-color: white;
+            border: 1px solid black;
+            padding: 15px;
+            margin: 15px;
+            width: 250px;
+            display: inline-block;
+            vertical-align: top;
+        }
+
+        .produto img {
+            width: 150px;
+            height: 120px;
+        }
+
+        form {
+            background-color: white;
+            border: 1px solid black;
+            padding: 15px;
+            width: 300px;
+        }
+
+        input, select {
+            margin-bottom: 10px;
+            padding: 5px;
+        }
+
+        footer {
+            background-color: #333333;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            margin-top: 25px;
+        }
